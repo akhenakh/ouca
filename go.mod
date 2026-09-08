@@ -3,10 +3,10 @@ module github.com/akhenakh/ouca
 go 1.26.6
 
 require (
-	charm.land/bubbletea/v2 v2.0.9
+	charm.land/bubbletea/v2 v2.0.7
 	github.com/akhenakh/maprender v0.0.0-20260824230925-ca8cfbf0bb25
 	github.com/akhenakh/mvtgo v0.0.0-20260426004454-bc6e3d2e2fd2
-	github.com/akhenakh/tiletea v0.0.0-20260824231246-2699bf541a2c
+	github.com/akhenakh/tiletea v0.0.0-20260827035354-15e835340236
 	github.com/peterstace/simplefeatures v0.59.0
 )
 
@@ -21,8 +21,8 @@ require (
 	github.com/benoitkugler/textlayout v0.3.2 // indirect
 	github.com/benoitkugler/textprocessing v0.0.6 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
-	github.com/charmbracelet/ultraviolet v0.0.0-20260812204455-68fa937c71be // indirect
-	github.com/charmbracelet/x/ansi v0.11.8 // indirect
+	github.com/charmbracelet/ultraviolet v0.0.0-20260525132238-948f4557a654 // indirect
+	github.com/charmbracelet/x/ansi v0.11.7 // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
 	github.com/charmbracelet/x/termios v0.1.1 // indirect
 	github.com/charmbracelet/x/windows v0.2.2 // indirect
